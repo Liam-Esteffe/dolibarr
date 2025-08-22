@@ -528,8 +528,8 @@ if (GETPOSTINT("search_thirdparty")) {
 if ($optioncss != '') {
 	$param .= '&optioncss='.urlencode($optioncss);
 }
-if ($action == 'reconcile' || $action == 'confirm_deleteonreconcile') {
-	$param .= '&action=reconcile';
+if ($action == 'reconcile' && $contextpage == 'banktransactionlist-1') {
+    $param .= '&reconcile=1';
 }
 $totalarray = array(
 	'nbfield' => 0,
